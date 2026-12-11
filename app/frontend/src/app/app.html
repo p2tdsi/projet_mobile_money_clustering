@@ -1,0 +1,13 @@
+@if (!utilisateur) {
+  <app-vitrine (connexionReussie)="onConnexion($event)"></app-vitrine>
+} @else {
+  <div class="min-h-screen bg-slate-950 text-white flex flex-col items-center justify-center p-6">
+    <p class="text-emerald-400 font-semibold text-lg mb-4">
+      ✅ Connexion réussie en tant que {{ utilisateur.nom_role }} ({{ utilisateur.id_role }}) !
+    </p>
+    <button (click)="utilisateur = null"
+      class="px-4 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded text-sm cursor-pointer">
+      Retour à la vitrine
+    </button>
+  </div>
+}

@@ -1,0 +1,165 @@
+<div class="min-h-screen bg-slate-950 text-slate-100 font-sans">
+  
+  <!-- Barre de navigation supérieure -->
+  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center border border-blue-400/30">
+          <div class="w-3.5 h-3.5 border-2 border-white rotate-45"></div>
+        </div>
+        <span class="text-lg font-bold tracking-tight text-white">TerangaPay</span>
+        <span class="text-xs font-mono text-slate-500 border-l border-slate-800 pl-3 hidden sm:inline">SECURITY OPS</span>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+        <a href="#engagements" class="hover:text-white transition">Nos engagements</a>
+        <a href="#prevention" class="hover:text-white transition">Prévention anti-arnaque</a>
+      </nav>
+
+      <button (click)="ouvrirModale()"
+        class="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-blue-500 rounded-md transition cursor-pointer">
+        Portail Sécurité
+      </button>
+    </div>
+  </header>
+
+  <!-- Section Hero -->
+  <section class="border-b border-slate-800">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12">
+      <div class="lg:col-span-7 p-8 sm:p-14 lg:border-r border-slate-800 flex flex-col justify-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded border border-blue-500/30 bg-blue-950/40 text-blue-400 text-xs font-medium w-fit mb-6">
+          Protection intelligente des comptes Mobile Money
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight mb-6">
+          Bienvenue sur TerangaPay. Vos transactions protégées à chaque seconde.
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl">
+          Notre moteur d'analyse comportementale surveille les transactions en continu pour détecter les tentatives d'intrusion et d'usurpation de carte SIM avant que votre solde ne soit compromis.
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+          <button (click)="ouvrirModale()"
+            class="px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm rounded-md transition cursor-pointer">
+            Accéder au portail de supervision
+          </button>
+          <a href="#prevention"
+            class="px-6 py-3 bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 font-semibold text-sm rounded-md transition">
+            Consignes anti-arnaque
+          </a>
+        </div>
+      </div>
+
+      <!-- Visuel réaliste : Terminal mobile & SMS Anti-Phishing -->
+      <div class="lg:col-span-5 p-8 sm:p-12 bg-slate-900/40 flex flex-col justify-center gap-5">
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5 shadow-2xl">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+            <span class="text-xs font-mono font-semibold text-red-400">ALERTE SMS TERANGAPAY</span>
+            <span class="text-xs font-mono text-slate-500">Temps réel</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed bg-slate-950 border border-slate-800 p-4 rounded font-mono">
+            "ALERTE URGENTE : Changement de carte SIM et retraits rapides détectés. Aucun lien n'est envoyé : appelez le service client officiel. Ne donnez JAMAIS votre code PIN."
+          </p>
+          <div class="mt-3 flex items-center justify-between text-xs text-slate-400">
+            <span>Norme Anti-Phishing : 0 lien URL</span>
+            <span class="text-emerald-400 font-medium">Compte protégé</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engagements en grille rigide -->
+  <section id="engagements" class="border-b border-slate-800">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-800">
+      <div class="p-8">
+        <div class="text-xs font-mono text-blue-400 mb-2">01 / SEGMENTATION</div>
+        <h3 class="text-base font-semibold text-white mb-2">Détection comportementale</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">Analyse de 8 habitudes financières et de sécurité pour isoler les attaques sans bloquer les commerçants.</p>
+      </div>
+      <div class="p-8">
+        <div class="text-xs font-mono text-blue-400 mb-2">02 / PRÉVENTION</div>
+        <h3 class="text-base font-semibold text-white mb-2">Alertes SMS Anti-Phishing</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">Notification immédiate sans aucun lien cliquable ni demande d'identifiant secret.</p>
+      </div>
+      <div class="p-8">
+        <div class="text-xs font-mono text-blue-400 mb-2">03 / GOUVERNANCE</div>
+        <h3 class="text-base font-semibold text-white mb-2">Journal d'audit SHA-256</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">Séparation stricte des rôles Analyste et Administrateur avec traçabilité cryptographique.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Règles Anti-Arnaque -->
+  <section id="prevention" class="max-w-7xl mx-auto px-6 py-12">
+    <h2 class="text-lg font-bold text-white mb-6">Règles de sécurité essentielles pour nos utilisateurs</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 bg-slate-900 border border-slate-800 rounded-lg">
+        <div class="text-xs font-mono text-amber-400 mb-1">RÈGLE 01</div>
+        <div class="font-semibold text-sm text-white mb-1">Code PIN personnel</div>
+        <p class="text-xs text-slate-400">Aucun agent TerangaPay ne demandera jamais votre code secret.</p>
+      </div>
+      <div class="p-5 bg-slate-900 border border-slate-800 rounded-lg">
+        <div class="text-xs font-mono text-amber-400 mb-1">RÈGLE 02</div>
+        <div class="font-semibold text-sm text-white mb-1">Zéro lien dans nos SMS</div>
+        <p class="text-xs text-slate-400">Nos alertes de sécurité ne contiennent jamais de lien hypertexte.</p>
+      </div>
+      <div class="p-5 bg-slate-900 border border-slate-800 rounded-lg">
+        <div class="text-xs font-mono text-amber-400 mb-1">RÈGLE 03</div>
+        <div class="font-semibold text-sm text-white mb-1">Perte soudaine de réseau</div>
+        <p class="text-xs text-slate-400">Contactez le service officiel en cas de coupure brusque de votre puce SIM.</p>
+      </div>
+      <div class="p-5 bg-slate-900 border border-slate-800 rounded-lg">
+        <div class="text-xs font-mono text-amber-400 mb-1">RÈGLE 04</div>
+        <div class="font-semibold text-sm text-white mb-1">Vérification directe</div>
+        <p class="text-xs text-slate-400">Ouvrez toujours votre application officielle pour vérifier votre solde.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modale de Connexion -->
+  @if (modaleOuverte) {
+    <div class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="bg-slate-900 border border-slate-700 rounded-lg max-w-md w-full p-6 shadow-2xl">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
+          <div>
+            <h3 class="text-base font-bold text-white">Connexion au Portail Sécurité</h3>
+            <p class="text-xs text-slate-400">Authentification des équipes habilitées</p>
+          </div>
+          <button (click)="modaleOuverte = false" class="text-slate-400 hover:text-white text-sm cursor-pointer">Fermer</button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2 mb-5">
+          <button type="button" (click)="ouvrirModale('analyste')"
+            class="py-2 px-3 text-xs font-medium bg-slate-950 hover:bg-slate-800 text-slate-300 border border-slate-800 rounded transition cursor-pointer">
+            Démo Analyste
+          </button>
+          <button type="button" (click)="ouvrirModale('admin')"
+            class="py-2 px-3 text-xs font-medium bg-slate-950 hover:bg-slate-800 text-blue-400 border border-slate-800 rounded transition cursor-pointer">
+            Démo Admin
+          </button>
+        </div>
+
+        <form (ngSubmit)="validerConnexion()" class="space-y-4">
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1">Identifiant</label>
+            <input type="text" [(ngModel)]="identifiant" name="identifiant" required
+              class="w-full px-3 py-2 bg-slate-950 border border-slate-700 rounded text-sm text-white">
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1">Mot de passe</label>
+            <input type="password" [(ngModel)]="motDePasse" name="motDePasse" required
+              class="w-full px-3 py-2 bg-slate-950 border border-slate-700 rounded text-sm text-white">
+          </div>
+
+          @if (erreur) {
+            <div class="p-2.5 bg-red-950/60 border border-red-800 text-red-300 text-xs rounded">{{ erreur }}</div>
+          }
+
+          <button type="submit"
+            class="w-full py-2.5 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm rounded transition cursor-pointer">
+            Ouvrir la session
+          </button>
+        </form>
+      </div>
+    </div>
+  }
+</div>
